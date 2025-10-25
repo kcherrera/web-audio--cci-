@@ -8,29 +8,65 @@ body {
     background-color: rgb(84, 84, 84);
 }
 
-#xy-pad {
-    width: 64vw;
+#web {
+    width: 60vw;
     height: 70vh;
-    border: 2px solid #fff;
+    border: 2px dotted #fff;
     background: rgba(255, 255, 255, 0.2);
-    position: relative;
+    position: absolute;
     cursor: crosshair;
-    background-image: url("web3.png");
+    background-image: url("/assets/web3.png");
+    background-position: center;
 }
 
 #spider {
     width: 150px;
     height: 144px;
-    background-image: url("spider2.png");
+    background-image: url("/assets/spider2.png");
     position: absolute;
     transform: translate(-50%, -50%);
     pointer-events: none;
 }
 
-button {
-    align-items: center;
+#play-button {
+    position: absolute;
+    top: 90px;
+    left: 30px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    /* font-style: italic; */
+    cursor: pointer;
+    /* background-color: rgba(255, 255, 255, 0.6); */
+    background-color: black;
+    border: dotted #fff 2px;
+    color: #fff;
+    border-radius: 10px;
 }
 
-/* #start-button {
+a {
+    color: #fff;
+    text-decoration: dashed underline;
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    font-style: italic;
+}
 
-    } */
+.spiders {
+    position: absolute;
+    top: 150px;
+    left: 30px;
+}
+
+.credit {
+    position: absolute;
+    top: 180px;
+    left: 30px;
+}
+
+a:hover {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#play-button:hover {
+    background-color: rgba(255, 255, 255, 0.6);
+}
