@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(84, 84, 84);
+}
+
+#xy-pad {
+    width: 64vw;
+    height: 70vh;
+    border: 2px solid #fff;
+    background: rgba(255, 255, 255, 0.2);
+    position: relative;
+    cursor: crosshair;
+    background-image: url("web3.png");
+}
+
+#spider {
+    width: 150px;
+    height: 144px;
+    background-image: url("spider2.png");
+    position: absolute;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+button {
+    align-items: center;
+}
+
+/* #start-button {
+
+    } */
